@@ -1,3 +1,7 @@
+# Live Website
+
+Live Demo: https://dsmdentalcarecom.vercel.app
+
 # Des Moines Dental Care — Premium Redesign
 
 A production-ready, agency-level redesign of [dsmdentalcare.com](https://www.dsmdentalcare.com) built with Next.js 15, TypeScript, Tailwind CSS, Framer Motion, GSAP, and Shadcn-style UI components.
