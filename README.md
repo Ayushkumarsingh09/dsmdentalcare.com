@@ -1,36 +1,90 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Des Moines Dental Care — Premium Redesign
+
+A production-ready, agency-level redesign of [dsmdentalcare.com](https://www.dsmdentalcare.com) built with Next.js 15, TypeScript, Tailwind CSS, Framer Motion, GSAP, and Shadcn-style UI components.
+
+## Tech Stack
+
+- **Next.js 15** (App Router)
+- **TypeScript**
+- **Tailwind CSS v4**
+- **Framer Motion** — scroll reveals, carousels, micro-interactions
+- **GSAP** — parallax scroll effects
+- **Radix UI / Shadcn-style** — accessible primitives
+- **Lucide Icons**
+- **next-themes** — dark mode support
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Features
 
-To learn more about Next.js, take a look at the following resources:
+### Homepage Sections (13)
+1. Premium full-screen hero with animated particles
+2. Trust bar with key differentiators
+3. Why Choose Us — interactive hover cards
+4. Featured Services — visual service grid
+5. Patient Experience Journey — interactive timeline
+6. Doctor Spotlight — Dr. Casey Gremore, DDS profile
+7. Before & After Gallery — drag slider
+8. Testimonials — carousel with real patient quotes
+9. Advanced Technology showcase
+10. Insurance & Financing with checker tool
+11. Location with Google Maps embed
+12. Appointment booking CTA with calendar picker
+13. Premium footer
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Premium Features
+- AI chatbot UI mockup with quick replies
+- Online appointment request form
+- Live availability calendar picker
+- Sticky mobile booking CTA
+- Floating contact & chat buttons
+- Smart search in header
+- FAQ accordion
+- Emergency appointment banner
+- Insurance checker
+- Dark mode toggle
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### SEO & Performance
+- Local Business / Dentist JSON-LD schema
+- FAQ structured data
+- OpenGraph & Twitter meta tags
+- `robots.txt` & `sitemap.xml`
+- Next.js Image optimization (AVIF/WebP)
+- Lazy-loaded images & maps
 
-## Deploy on Vercel
+## Real Business Data
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+All clinic information is sourced from the existing website:
+- **Phone:** (515) 288-3543
+- **Address:** 330 Laurel St, Suite 1400, Des Moines, IA 50314
+- **Doctor:** Casey Gremore, DDS
+- **Services, testimonials, insurance providers** — all from dsmdentalcare.com
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Project Structure
+
+```
+src/
+├── app/              # Layout, page, SEO files
+├── components/
+│   ├── features/     # Chatbot, emergency banner, sticky CTA
+│   ├── layout/       # Header, footer
+│   ├── providers/    # Theme, GSAP
+│   ├── sections/     # All 13 homepage sections
+│   └── ui/           # Reusable UI primitives
+├── hooks/            # Custom hooks
+└── lib/              # Data, utils, structured data
+```
